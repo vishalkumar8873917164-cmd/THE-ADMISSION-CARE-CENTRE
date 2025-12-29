@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us | The Admission Care Centre</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      padding: 20px;
+    }
+    .form-container {
+      max-width: 600px;
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      color: #333;
+    }
+    label {
+      font-weight: bold;
+      margin-top: 10px;
+      display: block;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      margin-top: 15px;
+      width: 100%;
+      padding: 12px;
+      background: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+<div class="form-container">
+  <h2>Contact Us</h2>
+  <p style="text-align:center;">
+    Get expert guidance for admissions in colleges and universities across India.
+  </p>
+
+  <form action="#" method="post">
+    <label>Full Name</label>
+    <input type="text" name="name" required>
+
+    <label>Mobile Number</label>
+    <input type="tel" name="phone" required>
+
+    <label>Email Address</label>
+    <input type="email" name="email">
+
+    <label>Course Interested In</label>
+    <input type="text" name="course">
+
+    <label>Preferred College / University</label>
+    <input type="text" name="college">
+
+    <label>Message / Query</label>
+    <textarea name="message" rows="4"></textarea>
+
+    <button type="submit">Submit Enquiry</button>
+  </form>
+</div>
+
+</body>
+</html>
